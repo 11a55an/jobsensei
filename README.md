@@ -1,23 +1,60 @@
-# Resume Matcher
+# JobSensei - AI-Powered Resume & Job Matcher
 
-This repository contains a Resume Matcher tool that matches job descriptions with resumes to facilitate the hiring process.
+JobSensei is a production-ready, LLM-powered tool designed to bridge the gap between candidate resumes and job descriptions. Using advanced analytical reasoning (via Groq Llama 3), it provides deep, evidence-based matching and actionable feedback.
 
-## Overview
+## Key Features
 
-Resume Matcher is a tool designed to streamline the recruitment process by matching job descriptions with candidate resumes. It aims to automate the initial screening of candidates and help recruiters identify the most suitable applicants quickly and efficiently.
+- **Double-Path Scoring System**:
+  - **Match Score**: Analyzes ATS compatibility, keyword density, experience alignment, and professional formatting (measurable results, action verbs).
+  - **Qualification Score**: Focuses strictly on the core technical and educational requirements.
+- **Deep Analytical Insights**: Unlike basic keyword matching, JobSensei uses LLMs to understand context, leadership, and technical nuances.
+- **Evidence-Based Feedback**: For every score, the AI provides specific "Evidence Found" (snippets/quotes from the resume) to justify its assessment.
+- **Actionable Roadmap**: Receive a prioritized list of missing items and recommendations to optimize your resume for a specific role.
+- **Detailed Terminal Reports**: Beautifully formatted CLI output for immediate feedback.
+- **Structured JSON Export**: Full analysis results saved for programmatic integration.
 
-## Features
+## Installation
 
-- **Job Description Parsing**: Automatically extract keywords and requirements from job descriptions.
-- **Resume Parsing**: Automatically extract skills, experiences, and qualifications from resumes.
-- **Matching Algorithm**: Utilize a matching algorithm to determine the suitability of a resume for a specific job.
+1. **Clone the repository**:
 
-## Technologies Used
+   ```bash
+   git clone <repo-url>
+   cd resume-matcher
+   ```
 
-- **Python**: Programming language used for the main implementation.
-- **Natural Language Processing (NLP)**: Utilized for text processing and analysis of job descriptions and resumes.
-- **Machine Learning Algorithms**: Employed for building and improving the matching algorithm.
+2. **Set up a virtual environment** (recommended):
 
-## Author
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate  # On Windows use: .venv\Scripts\activate
+   ```
 
-- Hassan Tahir - [@11a55an](https://github.com/11a55an)
+3. **Install dependencies**:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure Environment**:
+   Create a `.env` file in the root directory and add your Groq API Key:
+   ```env
+   GROQ_API_KEY=your_api_key_here
+   ```
+
+## Usage
+
+Run the analysis by providing paths to your resume (PDF or TXT) and the job description (TXT):
+
+```bash
+python3 main.py --resume data/my_resume.pdf --jd data/job_description.txt
+```
+
+### Options
+
+- `--resume`: Path to the resume file (Required).
+- `--jd`: Path to the job description file (Required).
+- `--output`: Path to save the JSON analysis (Default: `jobsensei_analysis.json`).
+
+## 📄 License
+
+MIT

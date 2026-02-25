@@ -1,0 +1,8 @@
+pymupdf
+spacy
+pandas
+groq
+pydantic
+pydantic[email]
+python-dotenv
+tenacity

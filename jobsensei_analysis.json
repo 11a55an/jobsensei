@@ -1,0 +1,278 @@
+{
+    "resume_analysis": {
+        "contact": {
+            "name": "Hassan Tahir",
+            "email": "iamhassantahir@gmail.com",
+            "phone": "+923034624939",
+            "linkedin": "",
+            "website": "https://11a55an.github.io"
+        },
+        "summary": "Results-driven Data Scientist and Senior Data Analyst with a strong background in machine learning and data analysis.",
+        "skills": [
+            "Python Programming",
+            "Machine Learning Algorithms (Random Forests, K-means clustering)",
+            "Data Visualization (Matplotlib, Seaborn)",
+            "Data Preprocessing",
+            "Data Cleaning",
+            "Tensorflow",
+            "PyTorch",
+            "Computer Vision",
+            "Git",
+            "Problem Solving",
+            "Team Collaboration",
+            "Communication Skills"
+        ],
+        "experience": [
+            {
+                "company": "Navigation and Communication Solutions Pvt Ltd",
+                "position": "Artificial Intelligence Engineer",
+                "location": "",
+                "dates": "2023 \u2014 Present",
+                "highlights": []
+            },
+            {
+                "company": "S&P Global",
+                "position": "Data Analyst",
+                "location": "",
+                "dates": "January 2022 \u2014 December 2022",
+                "highlights": []
+            }
+        ],
+        "education": [
+            {
+                "institution": "University of Gujrat",
+                "degree": "BS",
+                "major": "Computer Science",
+                "location": "",
+                "dates": "2018 \u2014 2022",
+                "gpa": ""
+            },
+            {
+                "institution": "Punjab College Sambrial",
+                "degree": "FSc",
+                "major": "Pre Engineering",
+                "location": "",
+                "dates": "2016 \u2014 2018",
+                "gpa": ""
+            },
+            {
+                "institution": "Allied School Husnain Campus",
+                "degree": "Matriculation",
+                "major": "",
+                "location": "",
+                "dates": "2014 \u2014 2016",
+                "gpa": ""
+            }
+        ],
+        "projects": [
+            {
+                "name": "Flood Forecasting System",
+                "description": "",
+                "technologies": [
+                    "Deep Learning"
+                ]
+            },
+            {
+                "name": "Sign Language Detection",
+                "description": "",
+                "technologies": [
+                    "Computer Vision"
+                ]
+            },
+            {
+                "name": "Transformer-based Stock Price Prediction",
+                "description": "",
+                "technologies": [
+                    "Regression Analysis"
+                ]
+            },
+            {
+                "name": "Music Recommendation System",
+                "description": "",
+                "technologies": [
+                    "Recommendation System"
+                ]
+            }
+        ],
+        "certifications": [
+            "Certified IBM Data Scientist",
+            "Certified IBM Machine Learning Engineer",
+            "Certified IBM AI Engineering Specialist"
+        ],
+        "languages": [],
+        "file_type": ".pdf",
+        "word_count": 213
+    },
+    "job_analysis": {
+        "title": "Senior Software Engineer (Python/AI)",
+        "company": "TechGenius Solutions",
+        "location": "Remote",
+        "skills_required": [
+            "Python",
+            "SQL",
+            "Docker",
+            "Kubernetes",
+            "AWS (EC2, S3, Lambda)",
+            "NLP frameworks (spaCy, NLTK)",
+            "LLMs"
+        ],
+        "experience_required": "5+ years",
+        "responsibilities": [
+            "Design and implement scalable backend services using Python and FastAPI",
+            "Integrate AI/ML models into production environments",
+            "Optimize database performance for large-scale data processing",
+            "Mentor junior engineers and conduct code reviews"
+        ],
+        "qualifications_required": [
+            "B.S. or M.S. in Computer Science or a related field",
+            "Expert proficiency in Python and SQL",
+            "Strong experience with cloud platforms",
+            "Excellent communication and problem-solving skills"
+        ]
+    },
+    "score_one": {
+        "ats_best_practices": {
+            "score": 70.0,
+            "weight": 10.0,
+            "feedback": "The resume is mostly well-structured, but the lack of LinkedIn profile and section headings could potentially cause issues with applicant tracking systems (ATS). The contact information is complete and the parseable structure is clear.",
+            "evidence": [
+                "email: iamhassantahir@gmail.com",
+                "phone: +923034624939",
+                "clear section headings: skills, experience, education"
+            ],
+            "missing": [
+                "LinkedIn profile",
+                "clear and consistent section headings"
+            ]
+        },
+        "keywords_skills": {
+            "score": 60.0,
+            "weight": 30.0,
+            "feedback": "While the resume mentions high-level skills matching the job description, such as Python and machine learning, specific versions or complementary tools like Docker, Kubernetes, and cloud platforms are missing.",
+            "evidence": [
+                "Python Programming",
+                "Machine Learning Algorithms"
+            ],
+            "missing": [
+                "Docker",
+                "Kubernetes",
+                "AWS (EC2, S3, Lambda)",
+                "NLP frameworks (spaCy, NLTK)",
+                "LLMs"
+            ]
+        },
+        "experience_abilities": {
+            "score": 40.0,
+            "weight": 25.0,
+            "feedback": "The resume lacks evidence of performing 90%+ of the job description responsibilities in previous roles. While there is experience in data analysis and AI engineering, specific experience with scalable backend services, database performance optimization, and mentoring junior engineers is missing.",
+            "evidence": [
+                "Artificial Intelligence Engineer at Navigation and Communication Solutions Pvt Ltd",
+                "Data Analyst at S&P Global"
+            ],
+            "missing": [
+                "Experience with scalable backend services using Python and FastAPI",
+                "Experience with integrating AI/ML models into production environments",
+                "Experience with database performance optimization",
+                "Mentoring or leading junior engineers"
+            ]
+        },
+        "requirements_qualifications": {
+            "score": 80.0,
+            "weight": 25.0,
+            "feedback": "The resume meets most of the education and certification requirements, but the years of experience required is not explicitly stated.",
+            "evidence": [
+                "B.S. in Computer Science",
+                "Certified IBM Data Scientist",
+                "Certified IBM Machine Learning Engineer"
+            ],
+            "missing": [
+                "Explicit years of experience (5+ years)"
+            ]
+        },
+        "word_count": {
+            "score": 30.0,
+            "weight": 5.0,
+            "feedback": "Word count is 213. Professional resumes typically range from 750-2000 words to provide sufficient detail for both ATS and humans.",
+            "evidence": [
+                "Calculated word count: 213"
+            ],
+            "missing": [
+                "Word count is significantly below the recommended threshold of 400-750 words."
+            ]
+        },
+        "measurable_results": {
+            "score": 0.0,
+            "weight": 2.5,
+            "feedback": "There are no distinct, quantified achievements mentioned in the resume, which makes it difficult to assess the candidate's impact in previous roles.",
+            "evidence": [],
+            "missing": [
+                "Quantified achievements (e.g., \"$2M saved\", \"20% growth\")"
+            ]
+        },
+        "action_verbs": {
+            "score": 20.0,
+            "weight": 2.5,
+            "feedback": "The resume lacks strong, varied action verbs, and instead uses simple verbs or phrases, which does not convey a sense of proactivity or leadership.",
+            "evidence": [
+                "Results-driven Data Scientist and Senior Data Analyst"
+            ],
+            "missing": [
+                "Strong, varied action verbs (e.g., \"Spearheaded\", \"Orchestrated\")"
+            ]
+        },
+        "total_match_score": 57.0
+    },
+    "score_two": {
+        "skills": {
+            "score": 60.0,
+            "weight": 40.0,
+            "feedback": "While the resume mentions high-level skills matching the job description, such as Python and machine learning, specific versions or complementary tools like Docker, Kubernetes, and cloud platforms are missing.",
+            "evidence": [
+                "Python Programming",
+                "Machine Learning Algorithms"
+            ],
+            "missing": [
+                "Docker",
+                "Kubernetes",
+                "AWS (EC2, S3, Lambda)",
+                "NLP frameworks (spaCy, NLTK)",
+                "LLMs"
+            ]
+        },
+        "experience_expertise": {
+            "score": 40.0,
+            "weight": 40.0,
+            "feedback": "The resume lacks evidence of performing 90%+ of the job description responsibilities in previous roles. While there is experience in data analysis and AI engineering, specific experience with scalable backend services, database performance optimization, and mentoring junior engineers is missing.",
+            "evidence": [
+                "Artificial Intelligence Engineer at Navigation and Communication Solutions Pvt Ltd",
+                "Data Analyst at S&P Global"
+            ],
+            "missing": [
+                "Experience with scalable backend services using Python and FastAPI",
+                "Experience with integrating AI/ML models into production environments",
+                "Experience with database performance optimization",
+                "Mentoring or leading junior engineers"
+            ]
+        },
+        "requirements_qualifications": {
+            "score": 80.0,
+            "weight": 20.0,
+            "feedback": "The resume meets most of the education and certification requirements, but the years of experience required is not explicitly stated.",
+            "evidence": [
+                "B.S. in Computer Science",
+                "Certified IBM Data Scientist",
+                "Certified IBM Machine Learning Engineer"
+            ],
+            "missing": [
+                "Explicit years of experience (5+ years)"
+            ]
+        },
+        "total_qualification_score": 56.0
+    },
+    "recommendations": [
+        "Add specific examples of experience with scalable backend services, AI/ML model integration, and database performance optimization",
+        "Include quantified achievements to demonstrate impact in previous roles",
+        "Use stronger, more varied action verbs to convey proactivity and leadership",
+        "Explicitly state years of experience and highlight relevant certifications"
+    ]
+}
