@@ -1,0 +1,17 @@
+Job Title: Senior Software Engineer (Python/AI)
+Company: TechGenius Solutions
+Location: Remote
+
+Key Responsibilities:
+- Design and implement scalable backend services using Python and FastAPI.
+- Integrate AI/ML models into production environments.
+- Optimize database performance for large-scale data processing.
+- Mentor junior engineers and conduct code reviews.
+
+Required Skills & Qualifications:
+- Expert proficiency in Python and SQL.
+- Strong experience with Docker, Kubernetes, and AWS (EC2, S3, Lambda).
+- Familiarity with NLP frameworks (spaCy, NLTK) and LLMs.
+- B.S. or M.S. in Computer Science or a related field.
+- 5+ years of professional software development experience.
+- Excellent communication and problem-solving skills.
