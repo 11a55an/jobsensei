@@ -1,59 +1,84 @@
-# JobSensei - AI-Powered Resume & Job Matcher
+# JobSensei - AI-Powered Job Application Suite
 
-JobSensei is a production-ready, LLM-powered tool designed to bridge the gap between candidate resumes and job descriptions. Using advanced analytical reasoning (via Groq Llama 3), it provides deep, evidence-based matching and actionable feedback.
+JobSensei is a production-ready, AI-powered toolset designed to simplify your job application process. It consists of two main components:
 
-## Key Features
+- **Resume Matcher (`matcher/`)**: A Python-based CLI tool that scores your resume against job descriptions with deep analytical feedback.
+- **JobSensei Extension (`extension/`)**: A Chrome extension that uses AI to automatically fill out job application forms based on your resume and user profile.
 
-- **Double-Path Scoring System**:
-  - **Match Score**: Analyzes ATS compatibility, keyword density, experience alignment, and professional formatting (measurable results, action verbs).
-  - **Qualification Score**: Focuses strictly on the core technical and educational requirements.
-- **Deep Analytical Insights**: Unlike basic keyword matching, JobSensei uses LLMs to understand context, leadership, and technical nuances.
-- **Evidence-Based Feedback**: For every score, the AI provides specific "Evidence Found" (snippets/quotes from the resume) to justify its assessment.
-- **Actionable Roadmap**: Receive a prioritized list of missing items and recommendations to optimize your resume for a specific role.
-- **Detailed Terminal Reports**: Beautifully formatted CLI output for immediate feedback.
-- **Structured JSON Export**: Full analysis results saved for programmatic integration.
+---
 
-## Installation
+## 1. Resume Matcher
 
-1. **Clone the repository**:
+Using advanced analytical reasoning (via Groq Llama 3), this tool provides deep, evidence-based matching between your resume and a job description.
 
+### Key Features
+
+- **Double-Path Scoring**: Match Score (ATS/Keyword density) and Qualification Score (Core requirements).
+- **Evidence-Based Feedback**: Specific "Evidence Found" snippets from your resume to justify scores.
+- **Actionable Roadmap**: Prioritized list of recommendations to optimize your resume.
+- **Structured Export**: Results saved in both beautiful terminal reports and JSON.
+
+### Installation & Setup
+
+1. **Navigate to the matcher directory**:
    ```bash
-   git clone <repo-url>
-   cd resume-matcher
+   cd matcher
    ```
-
-2. **Set up a virtual environment** (recommended):
-
+2. **Set up a virtual environment**:
    ```bash
    python3 -m venv .venv
-   source .venv/bin/activate  # On Windows use: .venv\Scripts\activate
+   source .venv/bin/activate
    ```
-
 3. **Install dependencies**:
-
    ```bash
    pip install -r requirements.txt
    ```
-
-4. **Configure Environment**:
-   Create a `.env` file in the root directory and add your Groq API Key:
+4. **Configure Environment**: Create a `.env` file in the `matcher/` directory:
    ```env
    GROQ_API_KEY=your_api_key_here
    ```
 
-## Usage
-
-Run the analysis by providing paths to your resume (PDF or TXT) and the job description (TXT):
+### Usage
 
 ```bash
 python3 main.py --resume data/my_resume.pdf --jd data/job_description.txt
 ```
 
-### Options
+---
 
-- `--resume`: Path to the resume file (Required).
-- `--jd`: Path to the job description file (Required).
-- `--output`: Path to save the JSON analysis (Default: `jobsensei_analysis.json`).
+## 2. JobSensei Extension (Chrome Extension)
+
+A powerful browser tool to automate job application forms with AI precision.
+
+### Key Features
+
+- **Intelligent Field Detection**: Automatically extracts questions, input types, and options from any webpage.
+- **AI Form Autofill**: Generates context-aware answers based on your resume and personal preferences.
+- **User Profile Management**: Save personal details (demographics, links, salary expectations) that aren't on your resume for more accurate fills.
+- **Answer Review**: Preview and edit AI-generated answers in the extension popup before they are filled into the form.
+
+### Build & Installation
+
+1. **Navigate to the extension directory**:
+   ```bash
+   cd extension
+   ```
+2. **Install Node dependencies**:
+   ```bash
+   npm install
+   ```
+3. **Build the extension**:
+   ```bash
+   npm run build
+   ```
+
+### Loading into Chrome
+
+1. Open Chrome and navigate to `chrome://extensions/`.
+2. Enable **Developer mode** (toggle in the top right).
+3. Click **Load unpacked**.
+4. Select the `extension/dist` folder from this repository.
+5. Click the extension icon and set your **Groq API Key** in the settings.
 
 ## 📄 License
 

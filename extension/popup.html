@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobSensei Auto-fill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="icons/icon48.png" alt="JobSensei Logo" class="logo">
+      <h1>JobSensei</h1>
+    </header>
+    
+    <main>
+      <div id="upload-section">
+        <p>Get started by uploading your resume.</p>
+        <button id="resume-upload-btn" class="primary-btn">Upload Resume</button>
+      </div>
+
+      <div id="status-section" class="hidden">
+        <div class="spinner"></div>
+        <p id="status-text">Parsing resume...</p>
+      </div>
+
+      <div id="action-section" class="hidden">
+        <p class="success-msg">Resume parsed successfully!</p>
+        <button id="autofill-btn" class="primary-btn">Detect & Generate Answers</button>
+        <div class="button-group" style="display: flex; gap: 5px; margin-top: 10px;">
+          <button id="profile-btn" class="secondary-btn" style="flex: 1;">My Profile</button>
+          <button id="reupload-btn" class="secondary-btn" style="flex: 1;">New Resume</button>
+        </div>
+      </div>
+
+      <div id="review-section" class="hidden">
+        <p>Review and edit answers if needed:</p>
+        <div id="review-list" style="max-height: 250px; overflow-y: auto; margin-bottom: 15px; border: 1px solid #eee; padding: 10px; border-radius: 4px;">
+          <!-- Dynamically populated -->
+        </div>
+        <div style="display: flex; gap: 5px;">
+          <button id="confirm-fill-btn" class="primary-btn" style="flex: 2;">Confirm & Fill Form</button>
+          <button id="cancel-review-btn" class="secondary-btn" style="flex: 1;">Back</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="options.html" target="_blank">Settings</a>
+    </footer>
+  </div>
+  <script src="lib/pdf.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

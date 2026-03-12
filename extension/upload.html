@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobSensei - Upload Resume</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    body { padding: 20px; width: auto; height: auto; display: flex; align-items: center; justify-content: center; min-height: 200px; }
+    .container { width: 100%; max-width: 400px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Upload Resume</h1>
+    </header>
+    <main>
+      <div id="upload-section">
+        <p>Select your resume (PDF or TXT) to get started.</p>
+        <label for="resume-upload" class="file-label">
+          <span>Choose File</span>
+          <input type="file" id="resume-upload" accept=".pdf,.txt">
+        </label>
+      </div>
+
+      <div id="status-section" class="hidden">
+        <div class="spinner"></div>
+        <p id="status-text">Processing...</p>
+      </div>
+
+      <div id="success-section" class="hidden">
+        <p class="success-msg">Resume uploaded successfully!</p>
+        <p>You can now close this window and use the extension on any job application page.</p>
+        <button id="close-btn" class="secondary-btn">Close</button>
+      </div>
+    </main>
+  </div>
+  <script src="lib/pdf.min.js"></script>
+  <script src="upload.js"></script>
+</body>
+</html>
