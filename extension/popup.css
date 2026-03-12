@@ -1,0 +1,150 @@
+:root {
+  --primary-color: #1a73e8;
+  --secondary-color: #5f6368;
+  --bg-color: #ffffff;
+  --text-color: #202124;
+  --border-radius: 8px;
+  --transition: all 0.3s ease;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.container {
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.logo {
+  width: 32px;
+  height: 32px;
+}
+
+h1 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+main {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+#upload-section p {
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px dashed var(--primary-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  background-color: #f8f9fa;
+  transition: var(--transition);
+}
+
+.file-label:hover {
+  background-color: #e8f0fe;
+}
+
+.file-label span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--primary-color);
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: var(--transition);
+}
+
+.primary-btn:hover {
+  background-color: #1557b0;
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 8px;
+  background-color: transparent;
+  color: var(--secondary-color);
+  border: 1px solid var(--secondary-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: var(--transition);
+}
+
+.secondary-btn:hover {
+  background-color: #f1f3f4;
+}
+
+.success-msg {
+  color: #1e8e3e;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border-left-color: var(--primary-color);
+  animation: spin 1s linear infinite;
+  margin: 0 auto 12px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+footer {
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 1px solid #e8eaed;
+  text-align: center;
+}
+
+footer a {
+  font-size: 0.8rem;
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

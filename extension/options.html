@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobSensei Settings</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 40px;
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #f8f9fa;
+      color: #202124;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    }
+    h1 { margin-top: 0; font-size: 1.5rem; }
+    .form-group { margin-bottom: 20px; }
+    label { display: block; margin-bottom: 8px; font-weight: 500; }
+    input[type="password"], input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    .help-text { font-size: 0.85rem; color: #5f6368; margin-top: 6px; }
+    .actions { display: flex; justify-content: flex-end; gap: 12px; }
+    button {
+      padding: 10px 24px;
+      border-radius: 4px;
+      font-weight: 500;
+      cursor: pointer;
+      border: none;
+    }
+    .save-btn { background-color: #1a73e8; color: white; }
+    .save-btn:hover { background-color: #1557b0; }
+    #status { margin-top: 15px; font-size: 0.9rem; font-weight: 500; }
+    .success { color: #1e8e3e; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>JobSensei Settings</h1>
+    <div class="form-group">
+      <label for="groq-api-key">Groq API Key</label>
+      <input type="password" id="groq-api-key" placeholder="Enter your Groq API key">
+      <p class="help-text">Your API key is stored locally and used only to communicate with Groq LLM.</p>
+    </div>
+    <div class="actions">
+      <button id="save" class="save-btn">Save Settings</button>
+    </div>
+    <div id="status"></div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

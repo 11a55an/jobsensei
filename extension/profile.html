@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobSensei - User Profile</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    body { width: 600px; height: auto; padding: 20px; }
+    .form-group { margin-bottom: 15px; }
+    .form-group label { display: block; margin-bottom: 5px; font-weight: 500; font-size: 14px; }
+    .form-group input, .form-group select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+    .section-title { border-bottom: 2px solid #eee; padding-bottom: 5px; margin: 20px 0 15px; font-size: 16px; color: #1a73e8; }
+    .profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .full-width { grid-column: span 2; }
+    .footer { margin-top: 30px; display: flex; justify-content: flex-end; gap: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>User Profile</h1>
+    <p>These details help the AI fill application forms more accurately.</p>
+  </header>
+
+  <main id="profile-form">
+    <div class="section-title">Personal / Demographics</div>
+    <div class="profile-grid">
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option value="">Select...</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Non-binary">Non-binary</option>
+          <option value="Prefer not to say">Prefer not to say</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="ethnicity">Ethnicity</label>
+        <input type="text" id="ethnicity" placeholder="e.g. Hispanic, Asian, White">
+      </div>
+      <div class="form-group">
+        <label for="veteranStatus">Veteran Status</label>
+        <select id="veteranStatus">
+          <option value="">Select...</option>
+          <option value="I am a veteran">I am a veteran</option>
+          <option value="I am not a veteran">I am not a veteran</option>
+          <option value="Prefer not to say">Prefer not to say</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="disabilityStatus">Disability Status</label>
+        <select id="disabilityStatus">
+          <option value="">Select...</option>
+          <option value="I have a disability">I have a disability</option>
+          <option value="I do not have a disability">I do not have a disability</option>
+          <option value="Prefer not to say">Prefer not to say</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="dateOfBirth">Date of Birth</label>
+        <input type="date" id="dateOfBirth">
+      </div>
+    </div>
+
+    <div class="section-title">Professional Links</div>
+    <div class="profile-grid">
+      <div class="form-group">
+        <label for="linkedin">LinkedIn Profile URL</label>
+        <input type="url" id="linkedin" placeholder="https://linkedin.com/in/...">
+      </div>
+      <div class="form-group">
+        <label for="github">GitHub Profile URL</label>
+        <input type="url" id="github" placeholder="https://github.com/...">
+      </div>
+      <div class="form-group full-width">
+        <label for="portfolio">Portfolio / Personal Website</label>
+        <input type="url" id="portfolio" placeholder="https://...">
+      </div>
+    </div>
+
+    <div class="section-title">Job Search Details</div>
+    <div class="profile-grid">
+      <div class="form-group">
+        <label for="noticePeriod">Notice Period</label>
+        <input type="text" id="noticePeriod" placeholder="e.g. 2 weeks, 1 month, Immediate">
+      </div>
+      <div class="form-group">
+        <label for="authorization">Legally authorized to work in...</label>
+        <input type="text" id="authorizationToWork" placeholder="e.g. USA, UK, India">
+      </div>
+      <div class="form-group">
+        <label for="currentSalary">Current Yearly Salary</label>
+        <input type="text" id="currentSalary" placeholder="e.g. $80,000">
+      </div>
+      <div class="form-group">
+        <label for="expectedSalary">Expected Yearly Salary</label>
+        <input type="text" id="expectedSalary" placeholder="e.g. $100,000">
+      </div>
+      <div class="form-group">
+        <label for="relocation">Open to relocation?</label>
+        <select id="openToRelocation">
+          <option value="">Select...</option>
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+          <option value="Remote only">Remote only</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="languages">Fluent Languages</label>
+        <input type="text" id="languages" placeholder="e.g. English, Spanish, French">
+      </div>
+    </div>
+
+    <div class="section-title">Misc</div>
+    <div class="profile-grid">
+      <div class="form-group">
+        <label for="gpa">Latest GPA Score (if applicable)</label>
+        <input type="text" id="gpa" placeholder="e.g. 3.8/4.0">
+      </div>
+      <div class="form-group">
+        <label for="drivingLicense">Driving License Information</label>
+        <input type="text" id="drivingLicense" placeholder="e.g. Class D, Commercial">
+      </div>
+      <div class="form-group full-width">
+        <label for="securityClearance">Security Clearance Information</label>
+        <input type="text" id="securityClearance" placeholder="e.g. Secret, Top Secret, None">
+      </div>
+    </div>
+
+    <div class="footer">
+      <span id="save-status" style="margin-right: auto; line-height: 40px; color: #34a853;"></span>
+      <button id="save-btn" class="primary-btn">Save Changes</button>
+      <button id="close-btn" class="secondary-btn">Close</button>
+    </div>
+  </main>
+  
+  <script src="profile.js"></script>
+</body>
+</html>
